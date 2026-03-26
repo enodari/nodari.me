@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:,">
+  <title>Edoardo Nodari</title>
+  <meta name="description" content="Full Stack Developer Mantova." />
+  <meta name="author" content="Edoardo Nodari" />
+  <meta property="og:title" content="Edoardo Nodari" />
+  <meta property="og:description" content="Full Stack Developer Mantova." />
+  <meta property="og:type" content="website" />
+  <style>
+    :root {
+      --color-bg: #191927;
+      --color-text: #f5f5ff;
+      --color-muted: #c5cae4;
+      --color-link: #8ecfff;
+      --color-metadonors: #f0c35b;
+      --color-donodoo: #cd84b9;
+      --color-riseact: #f0c35b;
+      --color-donationbox: #4ccfd0;
+    }
+
+    *,
+    *::before,
+    *::after {
+      font-size: inherit;
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: clamp(1.02rem, 0.98rem + 0.35vw, 1.22rem);
+    }
+
+    body {
+      font-family: system-ui;
+      background-color: var(--color-bg);
+      color: var(--color-text);
+      padding: 2.5rem 1.25rem;
+      font-size: 1rem;
+      line-height: 1.65;
+    }
+
+    main {
+      margin: 0 auto;
+      max-width: 65ch;
+    }
+
+    a {
+      --link-color: var(--color-link);
+      color: var(--link-color);
+      text-decoration-line: none;
+      text-decoration-thickness: 0.08em;
+      text-underline-offset: 0.2em;
+      transition: color 120ms ease, text-decoration-color 120ms ease;
+    }
+
+    a[href^="https://metadonors.it/"] {
+      --link-color: var(--color-metadonors);
+    }
+
+    a[href^="https://donodoo.it/"] {
+      --link-color: var(--color-donodoo);
+    }
+
+    a[href^="https://riseact.org/"] {
+      --link-color: var(--color-riseact);
+    }
+
+    a[href^="https://donationbox.tech/"] {
+      --link-color: var(--color-donationbox);
+    }
+
+    a:hover,
+    a:focus-visible {
+      outline: none;
+      text-decoration-line: underline;
+      text-decoration-color: currentColor;
+    }
+
+    h1 {
+      font-weight: bold;
+      font-size: 1rem;
+      line-height: 1.25;
+      margin: 0 0 0.35rem;
+    }
+
+    h2 {
+      color: var(--color-muted);
+      font-weight: normal;
+      font-size: 1rem;
+      line-height: 1.4;
+      margin: 0 0 1.5rem;
+    }
+
+    p {
+      margin: 0 0 1rem;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Edoardo Nodari</h1>
+    <h2>Full Stack Developer → Mantova, Italy</h2>
+    <p>Leading the R&D team at <a href="https://metadonors.it/">Metadonors</a>, developing solutions for nonprofit
+      organizations.</p>
+    <p>I work on products ranging from <a href="https://donodoo.it/">ERP systems</a> to lean <a
+        href="https://riseact.org/">SaaS platforms</a>, with a focus on modern payment systems and <a
+        href="https://donationbox.tech/">real-world interactions</a>.</p>
+    <p>You can find me on <a href="https://github.com/enodari/">github</a>, <a
+        href="https://www.linkedin.com/in/enodari/">linkedin</a> or email me at
+      <a href="mailto:info@nodari.me">info@nodari.me</a>.
+    </p>
+  </main>
+</body>
+</html>
